@@ -39,7 +39,7 @@ I work on **statistical genetics, population genetics, and multi-omics data anal
 
 | Area | What I use it for |
 |---|---|
-| **Genetics** | GWAS · rare-variant association testing (RVAT) · polygenic scores · LDSC · WGS |
+| **Genetics** | GWAS · rare-variant association testing (RVAT) · polygenic scores · WGS |
 | **Omics** | single-cell · spatial transcriptomics · metabolomics · proteomics |
 | **Data** | UK Biobank · Genomics England · hospital-based multi-omics cohorts |
 
