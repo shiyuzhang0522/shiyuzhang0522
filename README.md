@@ -52,7 +52,7 @@ I work on **statistical genetics, population genetics, and multi-omics data anal
 | Project | Description |
 |---|---|
 | [**Genetic Architecture of Cutaneous Melanoma**](https://github.com/shiyuzhang0522/Genetic_Architecture_of_Cutaneous_Melanoma) | Germline genetic architecture of cutaneous melanoma |
-| [**Interaction of Common & Rare Variant Risks**](https://github.com/shiyuzhang0522/Interaction-cvPGS-rvPGS) | How rare and common variant genetic risks interact to determine telomere length |
+| [**Interaction of Common & Rare Variant Risks**](https://github.com/shiyuzhang0522/Interaction-cvPGS-rvPGS) | How rare and common variant genetic risks interact to determine telomere length · [*Sci Bull* 2025](https://doi.org/10.1016/j.scib.2025.10.028) |
 | [**Metabolomic Profile of Aging**](https://github.com/shiyuzhang0522/Metabolomic.Aging.Score.250k.UKBB) | A metabolomic aging score in 250,341 UK Biobank participants · [*Nat Commun* 2024](https://doi.org/10.1038/s41467-024-52310-9) |
 
 ### 🔧 Pipelines & resources
